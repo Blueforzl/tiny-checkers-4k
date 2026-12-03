@@ -21,7 +21,6 @@ MAKEFUN_ENV_URL=http://127.0.0.1:8080 python3 main.py
 
 - `main.py` — the engine (<= 4,096 bytes, Python 3.13 stdlib only)
 - `LICENSE` — MIT
-- `BUILD_REPORT.md` — how it was built and graded (not part of the entry)
 
 ---
 
